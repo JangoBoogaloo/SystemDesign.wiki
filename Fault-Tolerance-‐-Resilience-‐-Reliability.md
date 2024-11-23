@@ -17,3 +17,6 @@ Fault need to happen to ensure resilience
 Chaos Engineering: try to fail test, auto experiment and run continuously
 
 # Reliability = `high availability` + `correctness` + `response time`
+
+# Mix Using Terms
+![image](https://github.com/user-attachments/assets/9e79c78e-15a6-4366-955c-0cc43dc3e958)
