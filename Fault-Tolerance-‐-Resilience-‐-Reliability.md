@@ -11,3 +11,5 @@ Plane (can not fail) vs Car (can fail)
 
 # Resilience =❓Fault Tolerance
 System in the face of faults can provide and maintain an acceptable level of service
+
+Fault need to happen to ensure resilience 
