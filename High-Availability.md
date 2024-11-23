@@ -31,3 +31,5 @@ Success ratio of requests
 * bulkhead
 * retries
 * idempotency
+
+### Detect failures
