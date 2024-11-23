@@ -24,3 +24,10 @@ Success ratio of requests
 * rate limiting
 * shuffle sharding
 * cell-based architecture
+
+### Protect system from failures and performance degradation of its dependencies
+* timeouts
+* circuit breakers
+* bulkhead
+* retries
+* idempotency
