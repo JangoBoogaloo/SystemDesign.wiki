@@ -13,3 +13,5 @@ Plane (can not fail) vs Car (can fail)
 System in the face of faults can provide and maintain an acceptable level of service
 
 Fault need to happen to ensure resilience 
+
+Chaos Engineering: try to fail test, auto experiment and run continuously
