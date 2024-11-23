@@ -7,3 +7,20 @@ System `uptime`, the percentage of time the system has been working and availabl
 Success ratio of requests
 
 99% => 1 request out of 100 fails
+
+## Solution
+
+### Redundancy 
+
+* eliminate single points of failure. Regions, zones, fallback, data replication
+
+### Switch without Losing data
+
+* Load balancing, reverse proxy, API gateway
+
+### Protect atypical client behavior
+
+* Load shedding
+* rate limiting
+* shuffle sharding
+* cell-based architecture
