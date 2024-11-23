@@ -34,3 +34,5 @@ Success ratio of requests
 
 ### Detect failures
 * monitoring
+
+## Service Level Objective (`SLO`)
