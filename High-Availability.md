@@ -33,3 +33,4 @@ Success ratio of requests
 * idempotency
 
 ### Detect failures
+* monitoring
