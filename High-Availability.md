@@ -35,5 +35,7 @@ Success ratio of requests
 ### Detect failures
 * monitoring
 
-## Service Level Objective (`SLO`)
+## Service Level Objective - `SLO`
 e.g. "a monthly uptime percentage of 99.99%"
+
+### Service Level Agreement - `SLA`
