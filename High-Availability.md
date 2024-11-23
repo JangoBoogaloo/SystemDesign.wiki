@@ -36,3 +36,4 @@ Success ratio of requests
 * monitoring
 
 ## Service Level Objective (`SLO`)
+e.g. "a monthly uptime percentage of 99.99%"
