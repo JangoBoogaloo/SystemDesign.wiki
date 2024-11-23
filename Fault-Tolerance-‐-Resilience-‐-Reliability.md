@@ -15,3 +15,5 @@ System in the face of faults can provide and maintain an acceptable level of ser
 Fault need to happen to ensure resilience 
 
 Chaos Engineering: try to fail test, auto experiment and run continuously
+
+# Reliability = `high availability` + `correctness` + `response time`
