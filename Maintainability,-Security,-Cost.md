@@ -11,11 +11,11 @@
 # Security - CIA
 
 ## Confidentiality
-* authorized access
+authorized access
 
 ## Integrity
-* no corrupt or lost
-* authorized modify
+no corrupt or lost
+authorized modify
 
 ## Availability
 * authorized can access
