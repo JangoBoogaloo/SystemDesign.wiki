@@ -16,6 +16,6 @@ Once data submitted to system, it is not lost
 * Pros: small, short creation time
 * Cons: long restoration, complicated restoration
 
-# RAID - Redundant Array of Independent Disks
+# [RAID - Redundant Array of Independent Disks](https://github.com/JangoBoogaloo/SystemDesign/wiki/RAID-%E2%80%90-Redundant-Array-of-Independent-Disks)
 
 * every `write`, data is written to multiple disks => multiple copy
