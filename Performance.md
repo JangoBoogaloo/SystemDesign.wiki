@@ -41,3 +41,6 @@ response time (client-side latency) = network delay (network latency) + service 
 
 ### [Sharding (Partitioning)](https://github.com/JangoBoogaloo/SystemDesign/wiki/Sharding-(Partitioning)) - Data Store Writes
 ![image](https://github.com/user-attachments/assets/9aa040de-9c2a-486d-9273-2efe056fa00f)
+
+# Bandwidth 
+max rate of data transfer across a path (bits per second)
