@@ -1,0 +1,14 @@
+# TCP
+![image](https://github.com/user-attachments/assets/66ed27be-0141-4b64-9502-1bdc305af73a)
+
+# UDP
+![image](https://github.com/user-attachments/assets/6379f1f2-1c51-4b2e-9d3d-aec0a7bfe2fe)
+
+# HTTP - HTTP/3 [QUIC](https://en.wikipedia.org/wiki/QUIC)
+![image](https://github.com/user-attachments/assets/99ae2a1c-c6cd-43b1-9b9b-60aaa7f99f35)
+
+## Request
+![image](https://github.com/user-attachments/assets/526597e4-f47c-4630-a0a8-e57c1248624b)
+
+## Response
+![image](https://github.com/user-attachments/assets/7e80da5d-5ca1-459b-841a-d1129388a314)
