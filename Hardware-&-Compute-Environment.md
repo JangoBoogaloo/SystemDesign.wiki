@@ -10,6 +10,8 @@
 A lightweight, standalone, executable package of software that includes everything needed to run an app.
 * code, runtime, system tools, system libraries, settings
 
+![image](https://github.com/user-attachments/assets/343d5e79-ecc2-4952-bb3e-be56ff574cdc)
+
 ## Serverless
 
 # Server
