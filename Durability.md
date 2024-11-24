@@ -28,3 +28,4 @@ Once data submitted to system, it is not lost
 ## Checksum
 * Write a file or data, we `generate checksum` number for file.
 * Read file, we verify `checksum`
+* Fix corruption by restore from healthy copy
