@@ -5,6 +5,15 @@
 After update completes, all clients read get the updated data
 
 * bank, e-commerce, booking system, distributed locks
-* Slow
+* request very slow
+* contradict to availability
 * C in [CAP](https://github.com/JangoBoogaloo/SystemDesign/wiki/CAP-Theorem) stands for linearizability
+
+## Eventual Consistency
+Eventually all reads will get latest update data
+
+* `inconsistency window` is typically small (sub-second)
+* request very fast
+* No sacrifice availability
+* example: DNS
 
