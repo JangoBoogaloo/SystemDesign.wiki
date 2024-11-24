@@ -13,6 +13,7 @@ A lightweight, standalone, executable package of software that includes everythi
 ![image](https://github.com/user-attachments/assets/343d5e79-ecc2-4952-bb3e-be56ff574cdc)
 
 ## Serverless
+![image](https://github.com/user-attachments/assets/24a235a3-528e-443e-b8e1-cf80d03089f0)
 
 # Server
 ![image](https://github.com/user-attachments/assets/1dbdfadb-d2fd-4cc6-a7f4-cebbde292872)
