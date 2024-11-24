@@ -18,4 +18,4 @@ no corrupt or lost
 authorized modify
 
 ## Availability
-* authorized can access
+authorized can access
