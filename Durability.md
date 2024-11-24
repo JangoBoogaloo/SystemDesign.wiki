@@ -22,3 +22,9 @@ Once data submitted to system, it is not lost
 * read is faster, as we can parallel read from many disks
 
 # Replication
+
+# Prevent Data Corruption
+
+## Checksum
+* Write a file or data, we `generate checksum` number for file.
+* Read file, we verify `checksum`
