@@ -1,2 +1,17 @@
-### Time or Rate
+### Time and Rate => Latency and Throughput 
 ![image](https://github.com/user-attachments/assets/ac0b9c40-6692-493e-b177-f03c101f54d9)
+
+
+# Latency
+
+response time (client-side latency) = network delay (network latency) + service time (server-side latency)
+
+## Network Latency
+* OSI model
+* network protocols
+
+## Server-Side Latency
+* fast algorithm
+* memory vs disk
+* parallel
+* local cache
