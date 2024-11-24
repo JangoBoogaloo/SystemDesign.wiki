@@ -1,0 +1,1 @@
+Once data submitted to system, it is not lost
