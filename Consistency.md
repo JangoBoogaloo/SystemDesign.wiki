@@ -6,5 +6,5 @@ After update completes, all clients read get the updated data
 
 * bank, e-commerce, booking system, distributed locks
 * Slow
-* C in CAP stands for linearizability
+* C in [CAP](https://github.com/JangoBoogaloo/SystemDesign/wiki/CAP-Theorem) stands for linearizability
 
