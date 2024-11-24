@@ -20,3 +20,5 @@ Once data submitted to system, it is not lost
 
 * every `write`, data is written to multiple disks => multiple copy
 * read is faster, as we can parallel read from many disks
+
+# Replication
