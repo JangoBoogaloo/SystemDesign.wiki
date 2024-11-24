@@ -15,3 +15,18 @@ response time (client-side latency) = network delay (network latency) + service 
 * memory vs disk
 * parallel
 * local cache
+
+## Client-Side Latency
+* No-blocking I/O
+* message format
+* data compression
+* CDN
+* external cache
+
+# Measure Latency
+
+## Average = sum latency / requests
+
+## Percentiles
+
+`p99`: `99` percent have latency lower than X second?
