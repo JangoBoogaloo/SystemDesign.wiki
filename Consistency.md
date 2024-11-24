@@ -17,3 +17,12 @@ Eventually all reads will get latest update data
 * No sacrifice availability
 * example: DNS
 
+### Problem
+* Data might `show or miss`: depends on request served by different replicate
+* Data in `wrong order`: copy in different order
+
+## Monotonic Reads
+
+## Read-Your-Writes
+
+## Consistent Prefix Reads
