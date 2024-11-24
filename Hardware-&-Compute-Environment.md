@@ -7,6 +7,8 @@
 ![image](https://github.com/user-attachments/assets/6babbfb5-e4e1-452a-a02d-44ebbacc2f82)
 
 ## Containers
+A lightweight, standalone, executable package of software that includes everything needed to run an app.
+* code, runtime, system tools, system libraries, settings
 
 ## Serverless
 
