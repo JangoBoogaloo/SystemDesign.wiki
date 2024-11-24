@@ -19,3 +19,5 @@ authorized modify
 
 ## Availability
 authorized can access
+
+# Cost Optimization
