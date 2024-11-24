@@ -19,3 +19,4 @@ Once data submitted to system, it is not lost
 # [RAID - Redundant Array of Independent Disks](https://github.com/JangoBoogaloo/SystemDesign/wiki/RAID-%E2%80%90-Redundant-Array-of-Independent-Disks)
 
 * every `write`, data is written to multiple disks => multiple copy
+* read is faster, as we can parallel read from many disks
