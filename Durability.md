@@ -1,3 +1,21 @@
 Once data submitted to system, it is not lost
 
 * Create and maintain `multiple copies` of data
+
+# Backup
+
+## Full Backup - Always Full Copy
+* Pros: short restoration time
+* Cons: long time creation
+
+## Differential Backup - Difference from Full Backup
+* Pros: smaller, shorter creation time
+* Cons: longer restoration
+
+## Incremental Backup - Difference from Last Diff
+* Pros: small, short creation time
+* Cons: long restoration, complicated restoration
+
+# RAID - Redundant Array of Independent Disks
+
+* every `write`, data is written to multiple disks => multiple copy
