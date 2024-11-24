@@ -36,5 +36,7 @@ response time (client-side latency) = network delay (network latency) + service 
 * split large task into smaller ones
 * run in parallel
 
-Message Queue
-![image](https://github.com/user-attachments/assets/55b8972c-9c3a-4aa1-b0f5-49fbd00c52e8)
+### Message Queue and [Stream Processing Patterns](https://github.com/JangoBoogaloo/SystemDesign/wiki/Streaming-Processing-Patterns)
+![image](https://github.com/user-attachments/assets/da98652f-179d-4ca9-a779-8667fc0df3a4)
+
+### Sharding (Partitioning)
