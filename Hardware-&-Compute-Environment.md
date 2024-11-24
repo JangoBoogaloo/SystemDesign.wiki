@@ -1,6 +1,7 @@
 # Computing Environment
 
 ## Physical Servers
+![image](https://github.com/user-attachments/assets/2cead0eb-0f65-400f-a6c8-fec254892e9d)
 
 ## Virtual Machines
 
