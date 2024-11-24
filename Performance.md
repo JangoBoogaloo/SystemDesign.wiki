@@ -39,4 +39,5 @@ response time (client-side latency) = network delay (network latency) + service 
 ### Message Queue and [Stream Processing Patterns](https://github.com/JangoBoogaloo/SystemDesign/wiki/Streaming-Processing-Patterns)
 ![image](https://github.com/user-attachments/assets/da98652f-179d-4ca9-a779-8667fc0df3a4)
 
-### Sharding (Partitioning)
+### Sharding (Partitioning) - Data Store Writes
+![image](https://github.com/user-attachments/assets/9aa040de-9c2a-486d-9273-2efe056fa00f)
