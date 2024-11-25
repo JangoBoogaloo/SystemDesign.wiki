@@ -17,3 +17,7 @@
 ## Read-through and Write-through pattern
 ![image](https://github.com/user-attachments/assets/50564d63-640f-4bb7-a90e-500947c169ba)
 
+## Write-behind Pattern
+![image](https://github.com/user-attachments/assets/17819714-45c1-40d9-9cae-83d362fa269b)
+
+
