@@ -8,3 +8,12 @@
 ![image](https://github.com/user-attachments/assets/ecc8d7cc-506f-484d-8e9e-db49f689c9d0)
 
 ![image](https://github.com/user-attachments/assets/ec5b7cd7-3684-433b-87d1-7bcd7e96192a)
+
+
+## Cache-aside Pattern
+
+![image](https://github.com/user-attachments/assets/24fc86fc-e766-4a2a-87f1-9eda13b2fd91)
+
+## Read-through and Write-through pattern
+![image](https://github.com/user-attachments/assets/50564d63-640f-4bb7-a90e-500947c169ba)
+
