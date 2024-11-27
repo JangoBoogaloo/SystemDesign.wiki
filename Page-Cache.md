@@ -1,1 +1,9 @@
 ![image](https://github.com/user-attachments/assets/63539bfe-47f6-4ab5-8db3-292e25dd7466)
+
+# Batching
+![image](https://github.com/user-attachments/assets/01df1a4a-20a5-4b1b-b109-332043837806)
+
+We have to rely on Page Cache
+
+# Page Cache
+![image](https://github.com/user-attachments/assets/4923f30f-254f-4e32-ac60-9b1e61655de9)
