@@ -7,3 +7,5 @@ We have to rely on Page Cache
 
 # Page Cache
 ![image](https://github.com/user-attachments/assets/4923f30f-254f-4e32-ac60-9b1e61655de9)
+
+![image](https://github.com/user-attachments/assets/3cdf228b-e6e8-4ff8-9dcb-ca9fe3715543)
