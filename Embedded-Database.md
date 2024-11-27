@@ -26,4 +26,5 @@
 #### Sharding
 increase write throughput for both `LSM-tree` and `B-tree` DB
 
-
+#### Distributed Cache
+increase read throughput for both
