@@ -16,5 +16,6 @@
 ## LSM-tree vs B-tree
 ![image](https://github.com/user-attachments/assets/2c34bd9e-63b4-4357-ad5e-83fcfbe36c5d)
 
+## Read vs Write
 ![image](https://github.com/user-attachments/assets/c8f1e406-b4d6-4595-8c17-3419eb0ace7c)
 
