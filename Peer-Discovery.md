@@ -1,4 +1,4 @@
-## Gossip Protocol
+## Gossip Protocol (TCP?)
 
 ![image](https://github.com/user-attachments/assets/eb3568f1-7895-4a87-b2d6-d6b11e5599c0)
 
