@@ -3,3 +3,12 @@
 
 ## Anycast
 ![image](https://github.com/user-attachments/assets/3f50e9f8-8cda-448c-9928-08085bdbfcb9)
+
+
+## DNS Record Types - A CNAME TXT
+
+A: IP Address
+CNAME: Canonical, map one `domain name` to another
+TXT: Text, arbitrary text-based info
+
+![image](https://github.com/user-attachments/assets/c6b2029e-320f-4deb-b889-0ab36001dd2c)
