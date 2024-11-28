@@ -7,3 +7,6 @@
 
 ### Detect Fail
 ![image](https://github.com/user-attachments/assets/f139c61a-7b34-47c4-9eec-0179bfabded0)
+
+### Applications
+![image](https://github.com/user-attachments/assets/9b5da99d-1eff-442b-8925-c6bf791952f0)
