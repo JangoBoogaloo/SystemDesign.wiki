@@ -26,3 +26,6 @@
 
 ## Real Live Situation
 ![image](https://github.com/user-attachments/assets/c4003ef1-7edb-44f7-a017-23c67781a486)
+
+### Internal System
+![image](https://github.com/user-attachments/assets/07740a89-9701-459b-ad9c-e9312384d64e)
