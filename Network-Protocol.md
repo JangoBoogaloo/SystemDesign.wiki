@@ -23,3 +23,5 @@
 * Message Format Rules: HTTP have better rule and easier to handle
 * Security: HTTP only port 80. And avoid dangerous external request reaching internal TCP communication. Firewall protection
 ![image](https://github.com/user-attachments/assets/d410a85a-480e-457d-9023-6d54d138331c)
+
+## Real Live Situation
