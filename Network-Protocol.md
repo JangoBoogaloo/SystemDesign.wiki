@@ -18,3 +18,6 @@
 
 # Choose Protocol
 ![image](https://github.com/user-attachments/assets/287fa5d8-8178-4e24-b6eb-b96ef3c2c079)
+
+## TCP vs HTTP
+![image](https://github.com/user-attachments/assets/d410a85a-480e-457d-9023-6d54d138331c)
