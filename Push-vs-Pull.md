@@ -16,7 +16,7 @@ Immediate Response: Short Polling ✅ Long Polling ❎
 ### Application
 * Chat
 
-## Server-Sent Events (SSE)
+## Server-Sent Events (SSE) - HTTP
 ![image](https://github.com/user-attachments/assets/444c4566-cfef-4ec9-b993-9b1ad7fb2682)
 
 ### Application
