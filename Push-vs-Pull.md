@@ -17,4 +17,9 @@ Immediate Response: Short Polling ✅ Long Polling ❎
 ![image](https://github.com/user-attachments/assets/444c4566-cfef-4ec9-b993-9b1ad7fb2682)
 
 ## Application Decision
+![image](https://github.com/user-attachments/assets/e3771d75-84a6-48a9-9601-d12c3d4599bb)
+
+### Chat System
 ![image](https://github.com/user-attachments/assets/7a4af7f6-32a2-434a-ad96-10a0a061913f)
+
+### High Frequency Messaging - Small Payload (Stock)
