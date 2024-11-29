@@ -13,4 +13,13 @@ Immediate Response: Short Polling ✅ Long Polling ❎
 ![image](https://github.com/user-attachments/assets/42950f0a-e231-47be-beb4-a4d3930db651)
 ![image](https://github.com/user-attachments/assets/7c02a53a-0916-4fef-9962-382e2ec08f0b)
 
+### Application
+* Chat
+
 ## Server-Sent Events (SSE)
+![image](https://github.com/user-attachments/assets/444c4566-cfef-4ec9-b993-9b1ad7fb2682)
+
+### Application
+* Email
+* Stock quotes
+* Twitter auto update
