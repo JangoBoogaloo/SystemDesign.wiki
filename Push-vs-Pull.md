@@ -7,3 +7,6 @@
 ### Short Polling vs Long Polling
 
 Immediate Response: Short Polling ✅ Long Polling ❎ 
+
+## Push
+![image](https://github.com/user-attachments/assets/42950f0a-e231-47be-beb4-a4d3930db651)
