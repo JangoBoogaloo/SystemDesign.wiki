@@ -12,3 +12,5 @@ Immediate Response: Short Polling ✅ Long Polling ❎
 ## WebSocket - Bidirectional Connection
 ![image](https://github.com/user-attachments/assets/42950f0a-e231-47be-beb4-a4d3930db651)
 ![image](https://github.com/user-attachments/assets/7c02a53a-0916-4fef-9962-382e2ec08f0b)
+
+## Server-Sent Events (SSE)
