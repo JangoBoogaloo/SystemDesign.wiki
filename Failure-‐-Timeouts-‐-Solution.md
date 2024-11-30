@@ -29,3 +29,5 @@ Operation result should be same after many times.
 ## Non Idempotent
 ![image](https://github.com/user-attachments/assets/caaf70b9-e160-4804-927c-b0aac37c8539)
 
+## Retry Or Not
+![image](https://github.com/user-attachments/assets/c5696745-e09f-4708-8a87-32621c51b2b6)
