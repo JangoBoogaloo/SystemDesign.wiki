@@ -27,5 +27,5 @@ alternative system
 Operation result should be same after many times.
 
 ## Non Idempotent
-![image](https://github.com/user-attachments/assets/43869a8f-f4a4-4d30-8d2c-d94cc0c46e55)
+![image](https://github.com/user-attachments/assets/caaf70b9-e160-4804-927c-b0aac37c8539)
 
