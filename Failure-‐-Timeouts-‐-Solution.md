@@ -20,3 +20,12 @@ switch to a redundant or standby system of the same type.
 ## Fallback
 alternative system
 ![image](https://github.com/user-attachments/assets/bcf5f038-ce5d-4175-aad8-e9127f97d48e)
+
+# Retry Solution
+
+## Idempotent
+Operation result should be same after many times.
+
+## Non Idempotent
+![image](https://github.com/user-attachments/assets/43869a8f-f4a4-4d30-8d2c-d94cc0c46e55)
+
