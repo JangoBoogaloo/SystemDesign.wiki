@@ -24,6 +24,9 @@ alternative system
 # Retry Solution
 ![image](https://github.com/user-attachments/assets/6f0bde3f-7425-40bd-8398-0fedd396f640)
 
+## Jitter
+![image](https://github.com/user-attachments/assets/0f42ee04-63dc-4cab-95ae-2973a2a04fdb)
+
 ## Idempotent
 Operation result should be same after many times.
 
