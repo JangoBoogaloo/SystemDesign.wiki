@@ -6,5 +6,8 @@ Multiple messages within a single request
 
 ![image](https://github.com/user-attachments/assets/5f1ec547-e839-4cf1-a0e0-ab6af6feab93)
 
+### Handle Failure
+![image](https://github.com/user-attachments/assets/c338b669-5cef-4263-aabb-3872f41f338b)
+
 ## Batch Format
 ![image](https://github.com/user-attachments/assets/78dc5c94-ad53-4973-ab97-e16526438910)
