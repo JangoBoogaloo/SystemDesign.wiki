@@ -14,3 +14,8 @@ Wrong Process Order May Occur
 
 # Sharding - Data Partitioning 
 ![image](https://github.com/user-attachments/assets/aff1d8a5-79f3-4091-91a2-398b1363cb11)
+
+## Real-life Example
+![image](https://github.com/user-attachments/assets/a5796f39-48b0-4c85-b3b2-ece1b98d7352)
+![image](https://github.com/user-attachments/assets/fc700971-5167-4aad-a628-28f508ca255f)
+
