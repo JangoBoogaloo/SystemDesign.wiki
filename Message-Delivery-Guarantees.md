@@ -15,5 +15,7 @@
 # Consumer Offsets
 ![image](https://github.com/user-attachments/assets/7d65577a-213f-41b6-a78b-b0ee472e04b6)
 
-
 ![image](https://github.com/user-attachments/assets/a6fda534-b049-4dd7-887b-a9bdf971be45)
+
+## Reliable
+Can redo tasks if needed.
