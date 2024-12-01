@@ -2,6 +2,10 @@
 
 # Operation Order and Duplication Issue
 
+## Push
+Wrong Process Order May Occur
+![image](https://github.com/user-attachments/assets/d47f8cc0-f900-48e4-9d2a-2f3402d3f4ef)
+
 ## Pull 
 ![image](https://github.com/user-attachments/assets/fcc0d2c5-948d-47d3-8ffd-36327df427ed)
 ![image](https://github.com/user-attachments/assets/4986b1f2-a6b6-459e-9c29-458ae079696d)
