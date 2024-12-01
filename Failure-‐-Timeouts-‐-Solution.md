@@ -22,6 +22,7 @@ alternative system
 ![image](https://github.com/user-attachments/assets/bcf5f038-ce5d-4175-aad8-e9127f97d48e)
 
 # Retry Solution
+![image](https://github.com/user-attachments/assets/6f0bde3f-7425-40bd-8398-0fedd396f640)
 
 ## Idempotent
 Operation result should be same after many times.
