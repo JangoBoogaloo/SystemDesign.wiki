@@ -15,5 +15,5 @@ Each shard responsible for a continuous range of keys
 ![image](https://github.com/user-attachments/assets/302b804f-0db5-49d9-b943-ea3b8bd4000c)
 
 ## Hash Strategy
-![image](https://github.com/user-attachments/assets/3b32a3f1-03ca-4f93-9e7e-5936ae523d60)
+![image](https://github.com/user-attachments/assets/5daaa72a-eef6-45da-a63a-337e1ca47280)
 
