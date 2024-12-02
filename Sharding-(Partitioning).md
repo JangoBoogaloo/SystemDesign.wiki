@@ -12,5 +12,8 @@ Create and store a mapping between keys and shards
 
 ## 2. Range Strategy
 Each shard responsible for a continuous range of keys
+![image](https://github.com/user-attachments/assets/302b804f-0db5-49d9-b943-ea3b8bd4000c)
 
 ## Hash Strategy
+![image](https://github.com/user-attachments/assets/3b32a3f1-03ca-4f93-9e7e-5936ae523d60)
+
