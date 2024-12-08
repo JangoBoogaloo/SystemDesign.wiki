@@ -8,7 +8,7 @@
 
 ## 1. Lookup Strategy
 Create and store a mapping between keys and shards
-![image](https://github.com/user-attachments/assets/885dc7a0-6dec-4424-b9c8-c4165c044954)
+![image](https://github.com/user-attachments/assets/705a41ea-f4c3-4fcd-aa27-f391f6ff9dd1)
 
 ## 2. Range Strategy
 Each shard responsible for a continuous range of keys
