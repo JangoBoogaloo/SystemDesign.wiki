@@ -4,5 +4,14 @@
 ![image](https://github.com/user-attachments/assets/eba98051-23d9-4b43-a897-1968ec9afc05)
 ![image](https://github.com/user-attachments/assets/39b0a79a-48e6-4444-a754-122e4550d9bd)
 
-## Pros
+### Rebalancing
 
+
+## Pros & Cons
+Pros
+* Speed and Simplicity
+
+Cons
+
+## Example
+![image](https://github.com/user-attachments/assets/0c50c302-3c48-45a4-a35c-3a389749146c)
