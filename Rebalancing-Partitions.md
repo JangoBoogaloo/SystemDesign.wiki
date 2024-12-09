@@ -10,3 +10,6 @@
 
 ## Fixed Number of shards
 ![image](https://github.com/user-attachments/assets/96f731f5-8a38-4c8b-9520-0da8664e01f3)
+
+## Real Life
+![image](https://github.com/user-attachments/assets/0d4eb00c-36dc-4e72-bdcb-09f41754c2c0)
