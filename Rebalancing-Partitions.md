@@ -1,4 +1,5 @@
 ## Split Shards when Grows beyond Size
+![image](https://github.com/user-attachments/assets/8a49bdd3-cf94-439a-a16f-1ab963d2086b)
 ![image](https://github.com/user-attachments/assets/a6c63250-b439-466a-9a31-a24f1b2af2fd)
 
 ## Split Shards when add a new Server
