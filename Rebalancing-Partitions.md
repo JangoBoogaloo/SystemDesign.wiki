@@ -1,0 +1,8 @@
+## Split Shards when Grows beyond Size
+![image](https://github.com/user-attachments/assets/a6c63250-b439-466a-9a31-a24f1b2af2fd)
+
+## Split Shards when add a new Server
+![image](https://github.com/user-attachments/assets/eac28e7a-8bfa-4749-85ec-283effee1ff0)
+
+## Fixed Number of shards
+![image](https://github.com/user-attachments/assets/96f731f5-8a38-4c8b-9520-0da8664e01f3)
