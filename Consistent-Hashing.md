@@ -12,6 +12,11 @@ Pros
 * Speed and Simplicity
 
 Cons
+* domino effect
+* servers do not split the circle evenly
+
+## Virtual Nodes - Resolve Cons
+![image](https://github.com/user-attachments/assets/f29f1cb8-1989-4c22-8ee4-cc515d93fdad)
 
 ## Example
 ![image](https://github.com/user-attachments/assets/0c50c302-3c48-45a4-a35c-3a389749146c)
