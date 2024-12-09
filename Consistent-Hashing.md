@@ -5,7 +5,7 @@
 ![image](https://github.com/user-attachments/assets/39b0a79a-48e6-4444-a754-122e4550d9bd)
 
 ### Rebalancing
-
+![image](https://github.com/user-attachments/assets/6521aedb-f22f-4d76-ae32-4cddcd86b103)
 
 ## Pros & Cons
 Pros
