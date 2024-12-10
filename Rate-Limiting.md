@@ -14,3 +14,7 @@ Request Not balanced
 
 ### Solution - Balance Request
 ![image](https://github.com/user-attachments/assets/9244f192-b3ad-4cbc-b9f6-e64ba47ad747)
+
+# Concepts Involved
+![image](https://github.com/user-attachments/assets/51647288-6fc1-4e0e-bcd9-bceb8faf5fea)
+
