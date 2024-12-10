@@ -6,3 +6,6 @@
 
 ## Rate Limiting Design
 ![image](https://github.com/user-attachments/assets/feb1cc18-6e49-417c-9aff-dcdc61ea5546)
+
+## Limitation - Multi Server
+![image](https://github.com/user-attachments/assets/8fd957e8-c678-475d-af7e-38358b61f9a8)
