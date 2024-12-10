@@ -6,4 +6,4 @@
 ![image](https://github.com/user-attachments/assets/c9005ec6-a344-40e8-9bd9-5fb373644400)
 
 ## Auto Scaling System Design
-![image](https://github.com/user-attachments/assets/40bd03ea-0aa7-446d-9ea6-d958d25d8002)
+![image](https://github.com/user-attachments/assets/5888fd96-3a6d-4a07-be40-929912a55ea4)
