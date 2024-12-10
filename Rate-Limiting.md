@@ -8,4 +8,9 @@
 ![image](https://github.com/user-attachments/assets/feb1cc18-6e49-417c-9aff-dcdc61ea5546)
 
 ### Limitation - Multi Server
+
+Request Not balanced
 ![image](https://github.com/user-attachments/assets/8fd957e8-c678-475d-af7e-38358b61f9a8)
+
+### Solution - Balance Request
+![image](https://github.com/user-attachments/assets/9244f192-b3ad-4cbc-b9f6-e64ba47ad747)
