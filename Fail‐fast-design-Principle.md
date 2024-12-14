@@ -3,3 +3,4 @@
 ![image](https://github.com/user-attachments/assets/6b0ffd4b-067a-4b30-9c50-6fb1ab6e1b89)
 
 ## Bulkhead Pattern
+Partition resources into groups of limited size and isolate groups
