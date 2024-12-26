@@ -4,7 +4,7 @@
 2 out of 3
 1. Consistency
 2. Availability
-3. Partition Tolerance
+3. Partition Tolerance (usually it is a must)
 
 ## Consistency
 All nodes/users see same data at same time
