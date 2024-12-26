@@ -6,7 +6,7 @@
 2. Availability
 3. Partition Tolerance (usually it is a must)
 
-## Consistency
+## [Consistency](https://github.com/JangoBoogaloo/SystemDesign/wiki/Consistency)
 All nodes/users see same data at same time
 
 ## Availability
